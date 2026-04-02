@@ -1,0 +1,70 @@
+.ourtech {
+  width: 95%;
+  height: auto;
+  margin: 0 auto;
+  /* height: 5rem; */
+  /* background-color: red; */
+  color: var(--dark-color);
+  margin-bottom: 12.8rem;
+}
+
+.ourtech_header {
+  margin-bottom: 9.6rem;
+}
+
+.ourtech_line {
+  width: 21.1rem;
+  height: 0.5rem;
+  background-color: var(--primary-color);
+  display: inline-block;
+  margin-bottom: 0.6rem;
+}
+.ourtech_header h2 span {
+  color: var(--secondary-color-dark);
+}
+
+.ourtech_main {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-items: center;
+}
+
+.ourtech_main_card {
+  border: 0.1rem solid var(--primary-color);
+  border-radius: 0.6rem;
+  width: 80%;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  padding: 3.8rem 1.6rem 6.6rem 1.6rem;
+}
+
+.ourtech_card_icon_cont {
+  height: 8.4rem;
+  width: 9.8rem;
+  background-color: var(--primary-color-light);
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  margin-bottom: 1.7rem;
+}
+.ourtech_main_card h4 {
+  margin-bottom: 1.3rem;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 75em) {
+}
+@media (max-width: 59em) {
+}
+@media (max-width: 50em) {
+  .ourtech_main {
+    grid-template-columns: 1fr;
+    row-gap: 5rem;
+  }
+}
+@media (max-width: 44em) {
+}
+@media (max-width: 23.5em) {
+}

@@ -1,0 +1,38 @@
+.menumodal {
+  height: auto;
+  width: 100%;
+  padding: 5rem 4rem 5rem 4rem;
+  position: fixed;
+  top: 7rem;
+  left: 0;
+  background-color: var(--tertiary-color);
+  z-index: 99;
+}
+
+.menumodal ul {
+  list-style: none;
+}
+.menumodal ul li {
+  margin-bottom: 5rem;
+}
+
+.mobilemenu_btn:link,
+.mobilemenu_btn:visited {
+  text-decoration: none;
+  color: var(--dark-color);
+  cursor: pointer;
+  display: inline-block;
+}
+
+.mobilemenu_contact_btn:link,
+.mobilemenu_contact_btn:visited {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--dark-color);
+  cursor: pointer;
+  background-color: var(--primary-color);
+  padding: 1rem 0;
+  width: 100%;
+  text-align: center;
+  border: 0.2rem solid var(--secondary-color);
+}

@@ -1,0 +1,54 @@
+.abouthero {
+  height: auto;
+  width: 100%;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.507), rgba(0, 0, 0, 0.589)),
+    url("/img/abouthero.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 27.6rem;
+  padding-bottom: 9.8rem;
+  color: var(--tertiary-color);
+  /* display: grid;
+  grid-template-columns: 1fr 1fr; */
+}
+
+.abouthero_cont {
+  width: 95%;
+  margin: 0 auto;
+  padding-right: 50rem;
+  /* background-color: red; */
+}
+
+.abouthero_cont p {
+  display: inline-block;
+  color: var(--dark-color);
+  padding: 1rem 15.7rem;
+  background-color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 75em) {
+  .abouthero_cont {
+    padding-right: 20rem;
+  }
+}
+@media (max-width: 59em) {
+  .abouthero_cont {
+    padding-right: 10rem;
+  }
+}
+@media (max-width: 44em) {
+  .abouthero_cont {
+    padding-right: 0;
+  }
+}
+@media (max-width: 31.25em) {
+  .abouthero_cont p {
+    padding: 1rem 10rem;
+  }
+}
+@media (max-width: 23.5em) {
+}

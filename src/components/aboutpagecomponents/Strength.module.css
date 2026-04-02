@@ -1,0 +1,118 @@
+.strength {
+  width: 95%;
+  height: auto;
+  background-color: var(--primary-color-dark);
+  margin: 0 auto;
+  color: var(--dark-color);
+  border-top-left-radius: 1.2rem;
+  border-top-right-radius: 1.2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  z-index: 9;
+  margin-bottom: 19.2rem;
+}
+
+.strength_text_cont {
+  border-top-left-radius: inherit;
+  padding-top: 3rem;
+  padding-left: 5.7rem;
+  /* justify-self: center; */
+}
+
+.strength_text_cont h2 {
+  display: inline-block;
+  padding: 1rem 3.3rem;
+  background-color: var(--primary-color);
+  margin-bottom: 6.4rem;
+}
+.strength_text_list {
+  list-style: none;
+  padding-left: 2.3rem;
+}
+.strength_text_list li {
+  display: flex;
+  align-items: center;
+  column-gap: 1.8rem;
+  color: var(--tertiary-color);
+}
+.strength_text_list li:not(:last-child) {
+  margin-bottom: 2.1rem;
+}
+
+.strength_advert_img {
+  width: 30%;
+  position: absolute;
+  /* display: none; */
+  bottom: 0;
+  left: 0;
+  transform: translate(40rem, 0rem);
+}
+
+.strength_card {
+  width: 100%;
+  background-color: var(--primary-color-light);
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+  padding-left: 20.1rem;
+  padding-bottom: 8.6rem;
+  padding-top: 11.9rem;
+}
+
+.strength_card_list {
+  list-style: none;
+  width: 90%;
+}
+.strength_card_list li {
+  width: 100%;
+  border: 0.1rem solid var(--primary-color);
+  padding: 0.9rem 1.3rem;
+  display: flex;
+  align-items: center;
+  column-gap: 2.7rem;
+}
+.strength_card_list li:not(:last-child) {
+  margin-bottom: 2.7rem;
+}
+
+.strength_card_list_icon_cont {
+  height: 6.8rem;
+  width: 7.6rem;
+  background-color: var(--primary-color);
+  border-radius: 0.6rem;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 75em) {
+  .strength_advert_img {
+    transform: translate(30rem, 0rem);
+  }
+}
+@media (max-width: 59em) {
+  .strength {
+    grid-template-columns: 1fr;
+    row-gap: 5rem;
+  }
+  .strength_card {
+    padding-left: 5rem;
+  }
+  .strength_advert_img {
+    width: 50%;
+    position: relative;
+    transform: translate(0rem, 0rem);
+    justify-self: center;
+    margin-bottom: -15rem;
+  }
+}
+@media (max-width: 44em) {
+}
+@media (max-width: 31.25em) {
+  .strength_text_cont {
+    padding-left: 1rem;
+  }
+}
+@media (max-width: 23.5em) {
+}
